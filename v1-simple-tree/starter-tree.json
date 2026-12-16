@@ -1,0 +1,25 @@
+{
+  "question": "Is it alive?",
+  "yes": {
+    "question": "Is it an animal?",
+    "yes": {
+      "question": "Does it live in water?",
+      "yes": { "guess": "a fish" },
+      "no": {
+        "question": "Do people keep it as a pet?",
+        "yes": { "guess": "a dog" },
+        "no": { "guess": "an elephant" }
+      }
+    },
+    "no": { "guess": "a tree" }
+  },
+  "no": {
+    "question": "Can you eat it?",
+    "yes": { "guess": "a pizza" },
+    "no": {
+      "question": "Does it use electricity?",
+      "yes": { "guess": "a phone" },
+      "no": { "guess": "a chair" }
+    }
+  }
+}
